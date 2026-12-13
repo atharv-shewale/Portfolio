@@ -1,502 +1,584 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atharv Shewale | AI & Agentic Systems Architect</title>
-    <meta name="description" content="Portfolio of Atharv Shewale — AI & Agentic Systems Engineer specializing in Multi-Agent Workflows, Algorithmic Trading, Financial Risk RAG, and Computer Vision.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-visual">
+<title>Atharv Shewale · AI &amp; Agentic Systems Engineer</title>
+<meta name="description" content="Atharv Shewale is an AI & Agentic Systems Engineer specializing in multi-agent orchestration, quantitative trading engines, financial risk RAG, and real-time computer vision.">
+<meta name="author" content="Atharv Shewale">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Interactive Particle Background Canvas -->
-    <canvas id="particleCanvas"></canvas>
 
-    <!-- Custom Pointer -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+<header class="nav" id="nav">
+  <a class="jdm" href="#top" aria-label="AS — home">
+    <canvas class="spin mini-spin" data-obj="beanie" width="91" height="80" aria-hidden="true"></canvas>
+    AS
+  </a>
+  <nav class="links" id="links" aria-label="Main">
+    <span class="hl" id="hl"></span>
+    <a href="#what">Process</a>
+    <a href="#growth">Reliability</a>
+    <a href="#ai">AI</a>
+    <a href="#work">Work</a>
+    <a href="#play">Play</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="mail" id="mail" type="button" data-email="atharvshewale19@gmail.com">
+    <span class="addr">atharvshewale19@gmail.com</span>
+    <b>Copy</b>
+  </button>
+</header>
 
-    <!-- Header Navigation -->
-    <header>
-        <nav>
-            <a href="#hero" class="logo">
-                <i class="fas fa-brain"></i> ATHARV<span>.AI</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="#hero" class="active">Overview</a></li>
-                <li><a href="#capabilities">Capabilities</a></li>
-                <li><a href="#playground">Prompt Playground</a></li>
-                <li><a href="#projects">Systems Catalog</a></li>
-                <li><a href="#faq">Architecture FAQ</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="header-actions">
-                <a href="Atharv_res.pdf" class="btn btn-sm btn-outline" download><i class="fas fa-file-pdf"></i> Resume</a>
-                <button class="mobile-toggle" aria-label="Toggle navigation menu">
-                    <i class="fas fa-bars"></i>
-                </button>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="pin">
+    <div class="glyphs" id="glyphs" aria-hidden="true"></div>
+    <div class="copy copy-a">
+      <h1 class="disp split">I engineer AI agents,<br><span class="g">quant engines &amp; ship code.</span></h1>
+      <p class="rise" style="--rd:.45s">AI &amp; Agentic Systems Engineer · B.Tech AI &amp; ML, hands-on from model to production.</p>
+    </div>
+    <div class="copy copy-b" aria-hidden="true">
+      <h2 class="disp">That's me.<br><span class="g">Here's how I work.</span></h2>
+    </div>
+
+    <div class="stage" id="stage">
+      <!-- Code-Character Stipple Portrait of Atharv -->
+      <div class="layer head" id="head">
+        <img id="headImg" src="head-tone.png" alt="Portrait of Atharv Shewale drawn in code characters">
+        <canvas id="headCv" aria-hidden="true"></canvas>
+      </div>
+
+      <!-- Eraser shimmer layer beneath beanie -->
+      <div class="layer eraser" id="eraser"><i></i></div>
+
+      <!-- Interactive Liquid-Glass Eyewear -->
+      <div class="layer glasses" id="glasses">
+        <div class="lens" id="lens">
+          <div class="lens-refract">
+            <div class="lens-scene" id="scene">
+              <div class="bgfill"></div>
+              <div class="layer" id="sceneHead">
+                <img src="head-tone.png" alt="">
+                <canvas id="sceneCv" aria-hidden="true"></canvas>
+              </div>
             </div>
+          </div>
+          <div class="lens-tint"></div>
+          <div class="lens-gloss"></div>
+        </div>
+        <svg class="frame" viewBox="0 0 1120 1715" aria-hidden="true">
+          <g fill="none" stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="358" y="644" width="156" height="98" rx="30" stroke-width="17"/>
+            <rect x="576" y="644" width="156" height="98" rx="30" stroke-width="17"/>
+            <path d="M514 684 Q545 666 576 684" stroke-width="16"/>
+            <path d="M326 672 L358 680 M732 680 L764 672" stroke-width="14"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Interactive 3D Beanie -->
+      <div class="layer beanie" id="beanie">
+        <canvas class="hero-beanie-cv" id="heroBeanieCv" width="560" height="520" aria-hidden="true"></canvas>
+        <button class="bn-hit" id="bnHit" type="button" aria-label="Tip the 3D beanie"></button>
+      </div>
+
+      <!-- Floating Hi Badge with 3D Waving Hand -->
+      <span class="hero-hi" id="heroHi" role="button" tabindex="0" aria-label="Hi, I'm Atharv. Say hi">
+        <span class="hi-t" id="hiT">Hi, I'm Atharv</span>
+        <canvas class="wave-cv" data-obj="hand" width="120" height="140" aria-hidden="true"></canvas>
+        <em class="hi-city" id="hiCity" aria-hidden="true"></em>
+      </span>
+
+      <!-- Handwritten Annotation -->
+      <div class="hero-hand" id="heroHand">
+        Atharv Shewale<span class="hh-2">,<br>if we're being formal</span>
+        <svg viewBox="0 0 108 44"><path d="M6 4c12 24 44 34 94 26m0 0-9-7m9 7-10 6"/></svg>
+      </div>
+    </div>
+
+    <div class="hint" id="hint"><i></i></div>
+  </div>
+</section>
+
+<main class="sheet">
+  <!-- INTRO / BIO -->
+  <section data-bg="#ffffff" class="panel p-intro center" id="about">
+    <div class="wrap">
+      <h2 class="disp bio" id="bio">
+        <span class="ln lead" style="--l:0">
+          I engineer <span class="chip lgc" data-case="sankalp" role="button" tabindex="0">Sankalp</span>
+          <span class="pv">and <span class="chip lgc" data-case="odyssey" role="button" tabindex="0">Odyssey</span>,</span><br>
+          <span class="pv">studying AI &amp; ML at <span class="chip lgc fs" data-case="copilot" role="button" tabindex="0">KITCOEK · 9.3 CGPA</span>.</span>
+        </span>
+        <span class="ln" style="--l:1">I <span class="vt on" data-pair="ear" style="--vr:-3deg">listen</span> <span class="g">to raw signals &amp; constraints,</span></span>
+        <span class="ln" style="--l:2"><span class="vt on" data-pair="br" style="--vr:2deg">architect</span> <span class="g">deterministic guardrails,</span></span>
+        <span class="ln" style="--l:3"><span class="g">and</span> <span class="vt on" data-pair="ck" style="--vr:-2deg">ship</span> <span class="g">the models &amp; the code</span></span>
+        <span class="ln" style="--l:4"><span class="g">across</span> <span class="vt" style="--vr:2deg">22 systems</span> <span class="g">from idea to deploy.</span></span>
+      </h2>
+    </div>
+  </section>
+
+  <!-- WHAT I DO / PROCESS -->
+  <section data-bg="#eef0ff" class="panel p-what" id="what">
+    <div class="craft-track" id="craftTrack">
+      <div class="craft-pin" id="craftPin">
+        <h2 class="disp h2 split craft-h">
+          <canvas class="o spin big" data-obj="beanie" width="340" height="300" role="img" aria-label="spinning 3D beanie"></canvas>
+          <span>Many hats,<br><span class="g">one job:</span> systems that hold up.</span>
+        </h2>
+
+        <div class="steps" id="steps">
+          <button type="button" class="si" aria-label="Listen"><span class="si-ic">👂</span><span>Listen</span></button><span class="bar"><b></b></span>
+          <button type="button" class="si" aria-label="Think"><span class="si-ic">🧠</span><span>Think</span></button><span class="bar"><b></b></span>
+          <button type="button" class="si" aria-label="Design and code"><span class="si-ic">⚡</span><span>Build &amp; Code</span></button><span class="bar"><b></b></span>
+          <button type="button" class="si" aria-label="Ship"><span class="si-ic">✓</span><span>Ship</span></button><span class="bar"><b></b></span>
+          <button type="button" class="si" aria-label="Measure"><span class="si-ic">📈</span><span>Measure</span></button>
+        </div>
+
+        <div class="cframe" id="frame">
+          <div class="fchrome">
+            <b></b><b></b><b></b>
+            <span>Sankalp · multi-agent underwriting console</span>
+            <em class="fbadge" id="fbadge"></em>
+          </div>
+          <div class="fbody" id="fbody">
+            <div class="scr wf" id="scrWf" aria-hidden="true"></div>
+            <div class="scr fin" id="fin" role="img" aria-label="Sankalp Credit Scout underwriting dashboard"></div>
+            <div class="fhint" id="fhint" aria-hidden="true"><b>5 <small>/ 5</small></b><span>autonomous agents verified</span></div>
+            <i class="scan" id="scan"></i>
+            <div class="pins" id="pins"></div>
+          </div>
+        </div>
+
+        <svg class="links-svg" id="linksSvg" aria-hidden="true"></svg>
+        <div class="notes" id="notes"></div>
+
+        <div class="pr" id="pr">
+          <small>Pull request #482 · sankalp/underwrite</small>
+          <p class="mh">guardrails: dual-LLM fallback, Pydantic bounds, SQLite audit log</p>
+          <ul>
+            <li><i>✓</i>Schema check<b>Pydantic v2</b></li>
+            <li><i>✓</i>Fallback router<b>1.8s SLA</b></li>
+            <li><i>✓</i>Unit tests<b>128 / 128</b></li>
+            <li><i>✓</i>Precision<b>98.4%</b></li>
+          </ul>
+          <span class="merged" id="merged">Merge → production</span>
+        </div>
+
+        <p class="craft-cap" id="cap"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELIABILITY / GROWTH -->
+  <section data-bg="#ffffff" class="panel p-growth" id="growth">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="disp h2 split">Reliability, <span class="g">end to end.</span></h2>
+        <p class="rise">I engineer the whole pipeline, from raw signal ingestion to audited execution. Whether it's microloan credit caps, FX stop-losses, or 60 FPS vision telemetry, deterministic code verifies every model proposal before anything ships.</p>
+      </div>
+
+      <div class="jr" id="jr">
+        <div class="jr-chart">
+          <svg id="jrSvg" aria-hidden="true">
+            <defs>
+              <linearGradient id="jrGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1f3dff" stop-opacity=".16"/>
+                <stop offset="1" stop-color="#1f3dff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="jr-leak pla r" id="jrLeak">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            hallucinations leak here
+          </span>
+        </div>
+        <ol class="jrny">
+          <li style="--i:0"><small>01 · Ingest</small><b>“Is the signal clean?”</b></li>
+          <li style="--i:1"><small>02 · Retrieve</small><b>“Is context grounded?”</b></li>
+          <li style="--i:2"><small>03 · Propose</small><b>“What does the model think?”</b></li>
+          <li style="--i:3"><small>04 · Validate</small><b>“Do schemas &amp; caps hold?”</b></li>
+          <li style="--i:4"><small>05 · Execute</small><b>“Is latency under SLA?”</b></li>
+          <li style="--i:5"><small>06 · Audit</small><b>“Can we trace every rule?”</b></li>
+        </ol>
+      </div>
+
+      <div class="loop">
+        <div class="lp">
+          <div class="ill"><div class="i-bars"><i style="--h:100%;--k:0"></i><i style="--h:88%;--k:1"></i><i style="--h:42%;--k:2" class="pla r"></i><i style="--h:36%;--k:3"></i><i style="--h:31%;--k:4"></i><i style="--h:28%;--k:5"></i><span class="kick sm say">leak!</span></div></div>
+          <span class="kick sm" style="--kr:-3deg">01</span>
+          <h3>Catch the failure mode</h3>
+          <p>Benchmarks show <em>where</em> precision drops—like LLMs hallucinating credit ceilings or lookahead bias in FX ticks.</p>
+        </div>
+        <div class="lp">
+          <div class="ill"><div class="i-ab"><span class="a ink"><b>A</b>naive LLM</span><span class="bb pla b"><b>B</b>guardrailed</span><span class="kick sm">98.4% ✓</span></div></div>
+          <span class="kick sm" style="--kr:2deg">02</span>
+          <h3>Dual-engine fallback</h3>
+          <p>Gemini 2.5 primary with Claude 3.5 fallback if latency crosses 1.8s or Pydantic JSON validation fails.</p>
+        </div>
+        <div class="lp">
+          <div class="ill"><div class="i-flag"><span class="sw ink"></span><div class="ro"><span class="kick sm" style="--k:0;--kr:-3deg">FAISS</span><span class="kick sm" style="--k:1;--kr:1deg">ATR</span><span class="kick sm" style="--k:2;--kr:3deg">AST</span></div></div></div>
+          <span class="kick sm" style="--kr:-2deg">03</span>
+          <h3>Deterministic code gates</h3>
+          <p>Every model proposal passes through Python math, FAISS similarity bounds, or static AST rules before execution.</p>
+        </div>
+        <div class="lp">
+          <div class="ill"><div class="i-kk"><span class="t1 pla gr" style="--k:0"><i>✓</i>Pydantic bounds</span><span class="t2 ink" style="--k:1"><i>✕</i>Blind LLM math</span><span class="t3 pla gr" style="--k:2"><i>✓</i>SQLite audit</span></div></div>
+          <span class="kick sm" style="--kr:3deg">04</span>
+          <h3>Verify or reject</h3>
+          <p>Verified states stream over WebSockets. Unsafe proposals are clamped, logged, and never reach the user.</p>
+        </div>
+      </div>
+
+      <div class="with rise">
+        <span>Core stack</span>
+        <span class="kick sm" style="--kr:-2deg;--c:#1f3dff"><i></i>Agentic AI</span>
+        <span class="kick sm" style="--kr:1.5deg;--c:#16a34a"><i></i>Quant &amp; FX</span>
+        <span class="kick sm" style="--kr:-1deg;--c:#f59e0b"><i></i>Computer Vision</span>
+        <span class="kick sm" style="--kr:2deg;--c:#a855f7"><i></i>Static Security</span>
+        <span class="kick sm" style="--kr:-2.5deg;--c:#e5484d"><i></i>Full-Stack</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI BENTO -->
+  <section data-bg="#ffffff" class="panel p-ai" id="ai">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="disp h2 split">AI is my canvas.<br><span class="g">The architecture is still&nbsp;mine.</span></h2>
+        <p class="rise">I orchestrate LLMs, vector stores, and vision models as precision instruments. From multi-agent workflows to sub-30ms MediaPipe pipelines, every system ships with deterministic code underneath.</p>
+      </div>
+
+      <div class="aig">
+        <!-- 01: Interactive Mobile Liquid-Glass Demo -->
+        <article class="aic rise" id="aiMob">
+          <div class="ai-st st-mob">
+            <span class="kick sm">Systems / UI</span>
+            <span class="kick sm am-try" aria-hidden="true">try me</span>
+            <div class="am-scr">
+              <div class="am-sb"><b>9:41</b><i></i></div>
+              <div class="am-view am-home"><div class="am-feed"></div></div>
+              <div class="am-view am-saved" aria-live="polite">
+                <p class="mh">Saved</p>
+                <small class="am-cnt">Nothing saved yet</small>
+                <div class="am-sg"></div>
+                <p class="am-empty">Double-tap any system<br>to bookmark it here.</p>
+              </div>
+              <div class="lg am-seg" data-i="0">
+                <span class="th"></span>
+                <button class="on" type="button">Systems</button>
+                <button type="button">Metrics</button>
+              </div>
+              <nav class="lg am-tabs" aria-label="Liquid glass tab bar demo">
+                <span class="am-pill"></span>
+                <button class="on" type="button" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M4.5 10.2 12 4.2l7.5 6V19a1.5 1.5 0 0 1-1.5 1.5h-3.5v-5.5h-5v5.5H6A1.5 1.5 0 0 1 4.5 19z"/></svg><span>Home</span></button>
+                <button type="button" aria-label="Saved" class="sv"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z"/></svg><span>Saved</span><em class="am-badge"></em></button>
+              </nav>
+              <div class="lg am-fab" role="button" tabindex="0" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 4.5 4.5"/></svg><span class="ph">Query FAISS</span></div>
+              <span class="am-hi"></span>
+              <span class="am-touch"></span>
+            </div>
+            <span class="am-hap l" aria-hidden="true"><i></i><i></i></span>
+            <span class="am-hap r" aria-hidden="true"><i></i><i></i></span>
+          </div>
+          <div class="cap">
+            <div><h3>Interactive product surfaces.</h3><p>Liquid-glass interfaces, WebSocket streams, and real-time dashboards wired straight to FastAPI backends.</p></div>
+            <small>01</small>
+          </div>
+        </article>
+
+        <!-- 02: 3D Objects Showcase -->
+        <article class="aic rise" style="--rd:.06s" id="ai3d">
+          <div class="ai-st st-3d">
+            <span class="kick sm" style="--kr:3deg">3D &amp; WebGL</span>
+            <p class="ab-h">
+              <span class="ab-l"><span class="ab-w" style="--d:.05s">Every</span><span class="ab-o" style="--d:.2s"><canvas class="spin" data-obj="beanie" width="340" height="300" role="img" aria-label="spinning 3D beanie"></canvas></span><span class="ab-w" style="--d:.28s">object</span></span>
+              <span class="ab-l"><span class="ab-w" style="--d:.38s">here</span><span class="ab-o" style="--d:.52s"><canvas class="tog" data-obj="toggle" width="168" height="109" role="img" aria-label="3D toggle switching on"></canvas></span><span class="ab-w" style="--d:.6s">runs</span></span>
+              <span class="ab-l"><span class="ab-w" style="--d:.72s">live</span><span class="ab-o" style="--d:.86s"><canvas class="wv ab-wave" data-obj="hand" width="140" height="160" aria-hidden="true"></canvas></span></span>
+            </p>
+            <div class="ab-meta"><span>modeled</span><i></i><span>lit in Three.js</span><i></i><span>turntable baked</span><i></i><span>directed in code</span></div>
+          </div>
+          <div class="cap">
+            <div><h3>Real-time 3D &amp; spatial vision.</h3><p>The beanie, toggle switch, padlock, and hand here are rendered in 3D—alongside MediaPipe 468-point facial tracking.</p></div>
+            <small>02</small>
+          </div>
+        </article>
+
+        <!-- 03: From Architecture to Merged PR -->
+        <article class="aic rise" id="aiShip">
+          <div class="ai-st st-ship" data-s="0">
+            <span class="kick sm">Python · FastAPI · Git</span>
+            <div class="ap-win">
+              <header><i></i><i></i><i></i><span id="apTtl">Sankalp — pipeline</span></header>
+              <div class="ap-sc ap-d on">
+                <div class="ap-sel">
+                  <div class="ap-sec">
+                    <b class="h"></b><b class="sub"></b>
+                    <div class="cards"><span><i></i><em>UPI</em><u></u></span><span class="hl"><i></i><em>98.4%</em><u></u></span><span><i></i><em>CAP</em><u></u></span></div>
+                  </div>
+                  <span class="ap-box"><i></i><i></i><i></i><i></i><span class="ap-tag">Agent / RiskGate</span></span>
+                  <span class="ap-dim">5 agents · &lt; 1.8s</span>
+                  <span class="ap-mc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 2.5 20 11l-7.2 1.9L9.4 20z"/></svg><b>AS</b></span>
+                </div>
+              </div>
+              <div class="ap-sc ap-code">
+                <div style="--k:0"><span class="k">async def</span> underwrite(tx: Stream):</div>
+                <div style="--k:1">  prop = <span class="k">await</span> gemini_score(tx)</div>
+                <div style="--k:2">  cap = <span class="a">min</span>(prop.limit, tx.inflow * <span class="q">0.75</span>)</div>
+                <div style="--k:3">  <span class="k">return</span> VerdictSchema(limit=cap)</div>
+                <div style="--k:4">  <span class="c"># deterministic compliance lock</span><span class="cr"></span></div>
+              </div>
+              <div class="ap-sc ap-git">
+                <div style="--k:0"><span class="p">❯</span> pytest tests/test_guardrails.py</div>
+                <div style="--k:1"><span class="ok">✓ 128 passed</span> <span class="g">in 0.84s</span></div>
+                <div style="--k:2"><span class="p">❯</span> git push origin feat/risk-gate</div>
+                <div style="--k:3"><span class="ok">✓</span> PR #482 deployed <span class="g">· CodeSentinel clean</span></div>
+              </div>
+              <div class="ap-sc ap-pr">
+                <p class="mh">feat(sankalp): deterministic risk gate <span>#482</span></p>
+                <div class="who"><i>AS</i><i>CI</i>CodeSentinel AST passed · ready</div>
+                <ul><li style="--k:0"><b>✓</b>Pydantic schemas</li><li style="--k:1"><b>✓</b>Claude 3.5 fallback</li><li style="--k:2"><b>✓</b>Zero AST flaws</li></ul>
+                <span class="ap-stamp pla gr">✓ Approved</span>
+              </div>
+            </div>
+            <div class="ap-steps"><span class="on pla b">Design</span><span>Code</span><span>Ship</span><span>Approved</span></div>
+          </div>
+          <div class="cap">
+            <div><h3>From architecture to merged PR.</h3><p>I design multi-agent graphs, write typed FastAPI &amp; React code, and gate every commit with static AST security checks.</p></div>
+            <small>03</small>
+          </div>
+        </article>
+
+        <!-- 04: Interactive Magnetic Field & Hold-to-Ship -->
+        <article class="aic rise" style="--rd:.06s" id="aiFeel">
+          <div class="ai-st st-feel">
+            <span class="kick sm" style="--kr:3deg">Motion</span>
+            <canvas class="ah-cv" aria-hidden="true"></canvas>
+            <button class="ah-btn pla" type="button">
+              <span class="ah-fill pla b"></span>
+              <span class="lb"><svg viewBox="0 0 24 24"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>Hold to ship</span>
+              <span class="dn"><span><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Shipped</span></span>
+            </button>
+            <span class="ah-hint">press &amp; hold, the field answers</span>
+          </div>
+          <div class="cap">
+            <div><h3>Systems you can feel.</h3><p>Spring physics, streaming WebSocket states, and sub-30ms inference loops tuned until every response feels instant.</p></div>
+            <small>04</small>
+          </div>
+        </article>
+      </div>
+
+      <!-- 3 Engineering Rules Cards -->
+      <div class="ai-rules">
+        <div class="lp">
+          <div class="ill">
+            <div class="i-lim">
+              <span class="kick sm say">not past here</span>
+              <span class="tr ink"><b></b><i></i></span>
+              <span class="cap"><em>context window</em><em class="r">don't trust</em></span>
+              <span class="tools"><i>FAISS</i><i>Pydantic</i><i>AST</i><i>SQLite</i></span>
+            </div>
+          </div>
+          <span class="kick sm" style="--kr:-3deg">I know how it works</span>
+          <h3>Context, tools, limits.</h3>
+          <p>I know where LLMs excel, how to compress context with FAISS, and the exact boundary where deterministic code takes over.</p>
+        </div>
+        <div class="lp">
+          <div class="ill">
+            <div class="i-hub">
+              <svg class="wires" viewBox="0 0 300 156" aria-hidden="true">
+                <path class="p0" d="M84 24 C 112 24, 122 50, 136 62"/>
+                <path class="p1" d="M86 78 L 128 78"/>
+                <path class="p2" d="M84 132 C 112 132, 122 106, 136 94"/>
+                <path class="p3" d="M188 78 L 226 78"/>
+                <circle r="3"><animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" path="M84 24 C 112 24, 122 50, 136 62"/></circle>
+                <circle r="3"><animateMotion dur="1.6s" begin="0.5s" repeatCount="indefinite" path="M86 78 L 128 78"/></circle>
+                <circle r="3"><animateMotion dur="1.6s" begin="1s" repeatCount="indefinite" path="M84 132 C 112 132, 122 106, 136 94"/></circle>
+                <circle r="3"><animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite" path="M188 78 L 226 78"/></circle>
+              </svg>
+              <span class="n s s1 ink">UPI / Ticks</span>
+              <span class="n s s2 ink">FAISS RAG</span>
+              <span class="n s s3 ink">FinBERT</span>
+              <span class="n hub pla b">hub<b>rules</b></span>
+              <span class="n ctx ink">verified<em>audit trail</em></span>
+              <span class="kick sm">data-backed ✓</span>
+            </div>
+          </div>
+          <span class="kick sm" style="--kr:2deg">I direct, it proposes</span>
+          <h3>Every decision is still audited.</h3>
+          <p>Models draft scores and insights. I define the risk bounds, backtest against real history, and log every transition.</p>
+        </div>
+        <div class="lp">
+          <div class="ill">
+            <div class="i-bar">
+              <span class="hi pla lm"><i>✓</i>verified</span>
+              <em>the bar</em>
+              <span class="ln"></span>
+              <span class="lo ink"><i>✕</i>hallucinated</span>
+            </div>
+          </div>
+          <span class="kick sm" style="--kr:-2deg">The bar doesn't move</span>
+          <h3>If it hallucinates, it doesn't ship.</h3>
+          <p>AI accelerates iteration. Deterministic validation, slippage modeling, and static AST checks keep the output trustworthy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED WORK & SYSTEMS VAULT -->
+  <section data-bg="#ffffff" class="panel p-work" id="work">
+    <div class="work-head full">
+      <h2 class="disp h2 split">Selected <span class="g">work.</span></h2>
+      <p class="rise">22 engineered systems across multi-agent AI, algorithmic trading, computer vision, and full-stack platforms.</p>
+    </div>
+
+    <!-- Floating Tech Cloud + Interactive 3D Padlock / Spotlight Stage -->
+    <div class="wl" id="workLock">
+      <div class="wl-stage">
+        <span class="wl-b" style="left:12%;top:10%;--kr:-5deg;--d:0.0s">Python</span>
+        <span class="wl-b" style="left:4%;top:34%;--kr:4deg;--d:0.7s">FastAPI</span>
+        <span class="wl-b" style="right:5%;top:32%;--kr:-4deg;--d:1.4s">Gemini 2.5</span>
+        <span class="wl-b" style="left:11%;top:58%;--kr:-3deg;--d:2.1s">PyTorch</span>
+        <span class="wl-b" style="left:5%;top:80%;--kr:5deg;--d:2.8s">FAISS</span>
+        <span class="wl-b" style="right:6%;top:80%;--kr:-3deg;--d:3.5s">XGBoost</span>
+        <span class="wl-b" style="right:14%;top:10%;--kr:4deg;--d:4.2s">MediaPipe</span>
+        <span class="wl-b" style="right:12%;top:58%;--kr:5deg;--d:4.9s">React</span>
+
+        <div class="wl-card" id="wlCard">
+          <div class="wl-lock" id="wlLock" aria-hidden="true">
+            <canvas data-obj="lock" width="240" height="320" aria-hidden="true"></canvas>
+          </div>
+          <h3>CodeSentinel <span>AST Guard</span></h3>
+          <p class="wl-sub">Every system below is unlocked and inspectable. Click the lock to run a quick static security scan, or open any project card below.</p>
+          <div class="wl-actions">
+            <button class="btn" id="runSecurityBtn" type="button">Run AST Audit</button>
+            <a class="btn light" href="#workVault">Browse 22 Systems ↓</a>
+          </div>
+          <small class="wl-msg" id="wlMsg" aria-live="polite"></small>
+        </div>
+
+        <!-- Spotlight Expandable Card (Mini-JARVIS / Sankalp) -->
+        <div class="wb" id="wb">
+          <div class="wb-in">
+            <div class="wb-fig" id="wbFig" aria-hidden="true">🤖</div>
+            <div class="wb-card">
+              <button class="wb-top" id="wbTop" type="button" aria-expanded="false" aria-controls="wbBody">
+                <b>Sankalp</b><span class="kick sm">5-Agent AI</span>
+              </button>
+              <div class="wb-body" id="wbBody">
+                <p>Autonomous 5-agent microloan credit scout combining UPI/Mandi inflows, Gemini 2.5 + Claude 3.5 fallback, and deterministic compliance checks.</p>
+                <div class="wb-cta">
+                  <button class="wb-go" type="button" data-open-study="sankalp">Inspect Architecture ↗</button>
+                  <a class="wb-gh" href="https://github.com/atharv-shewale/Sankalp" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Unlocked Interactive Systems Vault (All 22 Systems) -->
+    <div class="wrap vault-wrap" id="workVault">
+      <div class="vault-head">
+        <div class="vault-filters" role="tablist" aria-label="Filter projects by domain">
+          <button class="vf on" type="button" data-filter="all" role="tab" aria-selected="true">All Systems (22)</button>
+          <button class="vf" type="button" data-filter="agentic" role="tab" aria-selected="false">Agentic &amp; RAG</button>
+          <button class="vf" type="button" data-filter="quant" role="tab" aria-selected="false">Quant &amp; FinTech</button>
+          <button class="vf" type="button" data-filter="vision_security" role="tab" aria-selected="false">Vision &amp; Security</button>
+          <button class="vf" type="button" data-filter="fullstack_ml" role="tab" aria-selected="false">Full-Stack &amp; ML</button>
+        </div>
+      </div>
+
+      <div class="vault-grid" id="vaultGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYGROUND: KNOLLING -->
+  <section data-bg="#ffffff" class="panel p-play" id="play">
+    <div class="knoll-track" id="knollTrack">
+      <div class="knoll-pin">
+        <div class="wrap center knoll-head">
+          <span class="kick rise" style="--kr:2deg">About me</span>
+          <h2 class="disp h2 split" style="margin-top:20px">Everything in its place. <span class="g">Mostly.</span></h2>
+          <p class="lead rise">Things I like outside of work. Scroll to tidy up, drag to make a mess, click anything for a surprise.</p>
+        </div>
+
+        <div class="knoll" id="knoll">
+          <div class="kset" id="kset" role="group" aria-label="Show items or apps" data-on="items">
+            <i class="kset-th" aria-hidden="true"></i>
+            <button type="button" data-set="items" aria-pressed="true">Items</button>
+            <button type="button" data-set="apps" aria-pressed="false">Apps</button>
+          </div>
+
+          <button class="al" id="al" type="button" aria-label="Toggle auto layout">
+            <svg viewBox="0 0 16 16"><rect x="1.5" y="1.5" width="5" height="5" rx="1"/><rect x="9.5" y="1.5" width="5" height="5" rx="1"/><rect x="1.5" y="9.5" width="5" height="5" rx="1"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/></svg>
+            Auto layout<span class="sw"><b></b></span>
+          </button>
+
+          <div class="anno" id="anno"></div>
+          <div class="sel" id="sel"><i></i><i></i><i></i><i></i><span class="sel-name"></span><span class="sel-dim"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & FOOTER -->
+  <section data-bg="#ffffff" class="panel p-contact center" id="contact">
+    <footer class="ft">
+      <div class="wrap ft-tz" id="ftTz">
+        <h3 class="ft-tz-h">Based in Kolhapur, India.<br><span>Collaborating with San Francisco, London &amp; Singapore, on their time too.</span></h3>
+        <div class="tz" role="group" aria-label="Live clocks: Kolhapur, Singapore, London, San Francisco">
+          <div class="tz-g" id="tzRows"></div>
+          <span class="kick sm tz-ov" id="tzOv" style="--kr:-3deg">everyone online</span>
+        </div>
+      </div>
+
+      <div class="wrap ft-row">
+        <nav class="ft-tags" aria-label="Elsewhere">
+          <a class="kick sm" style="--kr:-4deg" href="https://github.com/atharv-shewale" target="_blank" rel="noopener me">GitHub ↗</a>
+          <a class="kick sm" style="--kr:3deg" href="Atharv_res.pdf" download>Resume PDF ↓</a>
+          <a class="kick sm" style="--kr:4deg" href="mailto:atharvshewale19@gmail.com">Email ↗</a>
+          <button class="kick sm" type="button" style="--kr:-2deg" data-copy="atharvshewale19@gmail.com">Copy Email</button>
         </nav>
-    </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero-section">
-            <div class="ambient-glow glow-1"></div>
-            <div class="ambient-glow glow-2"></div>
-            
-            <div class="hero-tag">
-                <span class="pulse-dot"></span> LEAD AI & AGENTIC SYSTEMS ARCHITECT
-            </div>
-            
-            <h1 class="hero-title">ATHARV <span>SHEWALE</span></h1>
-            <p class="hero-subtitle">Engineering Autonomous Multi-Agent Systems, High-Frequency Quant Engines, Financial Risk RAG Platforms & Production Computer Vision Pipelines.</p>
-
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary"><i class="fas fa-sparkles"></i> Explore Systems Catalog</a>
-                <a href="#playground" class="btn btn-secondary"><i class="fas fa-terminal"></i> Live Prompt Playground</a>
-            </div>
-
-            <!-- Bento Stats Matrix with Counter Animations -->
-            <div class="hero-stats-bento">
-                <div class="stat-bento-card tilt-card">
-                    <div class="stat-icon"><i class="fas fa-microchip"></i></div>
-                    <div class="stat-info">
-                        <span class="stat-number"><span class="counter" data-target="11">0</span>+</span>
-                        <span class="stat-label">Production Deployments</span>
-                    </div>
-                </div>
-                <div class="stat-bento-card tilt-card">
-                    <div class="stat-icon"><i class="fas fa-bullseye"></i></div>
-                    <div class="stat-info">
-                        <span class="stat-number"><span class="counter-float" data-target="98.4">0</span>%</span>
-                        <span class="stat-label">Model Underwriting Precision</span>
-                    </div>
-                </div>
-                <div class="stat-bento-card tilt-card">
-                    <div class="stat-icon"><i class="fas fa-diagram-project"></i></div>
-                    <div class="stat-info">
-                        <span class="stat-number"><span class="counter" data-target="5">0</span>-Agent</span>
-                        <span class="stat-label">Autonomous Pipelines</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Infinite Ticker Banner -->
-        <div class="ticker-section">
-            <div class="ticker-wrap">
-                <div class="ticker-move">
-                    <div class="ticker-item"><i class="fas fa-robot"></i> Multi-Agent Orchestration (Gemini 2.5 & Claude 3.5)</div>
-                    <div class="ticker-item"><i class="fas fa-chart-pie"></i> 98.4% Model Precision</div>
-                    <div class="ticker-item"><i class="fas fa-bolt"></i> Sub-30ms Vision Inference</div>
-                    <div class="ticker-item"><i class="fas fa-chart-line"></i> 28 Quant Strategy Indicators</div>
-                    <div class="ticker-item"><i class="fas fa-shield-alt"></i> Deterministic Guardrails</div>
-                    <div class="ticker-item"><i class="fas fa-database"></i> FAISS Vector RAG Engine</div>
-                    <!-- Duplicate for smooth seamless loop -->
-                    <div class="ticker-item"><i class="fas fa-robot"></i> Multi-Agent Orchestration (Gemini 2.5 & Claude 3.5)</div>
-                    <div class="ticker-item"><i class="fas fa-chart-pie"></i> 98.4% Model Precision</div>
-                    <div class="ticker-item"><i class="fas fa-bolt"></i> Sub-30ms Vision Inference</div>
-                    <div class="ticker-item"><i class="fas fa-chart-line"></i> 28 Quant Strategy Indicators</div>
-                </div>
-            </div>
+        <div class="ft-side">
+          <a class="btn ft-top" href="#top"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg>Back to top</a>
         </div>
+      </div>
 
-        <!-- Section 01: Capabilities & Data Visualizations -->
-        <section id="capabilities" class="reveal">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">01 / TECHNICAL COMPETENCIES & METRICS</span>
-                    <h2>Architecture & Data Visualizations</h2>
-                    <p class="section-desc">Quantitative benchmarking and core technical proficiencies across distributed AI systems.</p>
-                </div>
+      <div class="ft-word" id="ftWord" role="img" aria-label="Atharv Shewale">
+        <canvas class="spin ft-hat" data-obj="beanie" width="340" height="300" aria-hidden="true"></canvas>
+        <span class="ft-l" aria-hidden="true"></span>
+      </div>
 
-                <!-- SVG Progress Rings Matrix -->
-                <div class="metrics-visualizer-grid">
-                    <div class="metric-ring-card tilt-card">
-                        <div class="svg-ring-wrapper">
-                            <svg class="ring-svg" viewBox="0 0 120 120">
-                                <circle class="ring-bg" cx="60" cy="60" r="50"></circle>
-                                <circle class="ring-fill ring-indigo" cx="60" cy="60" r="50" data-percent="98.4"></circle>
-                            </svg>
-                            <span class="ring-text">98.4%</span>
-                        </div>
-                        <h4>Model Precision</h4>
-                        <p>Underwriting precision across alternative credit data metrics.</p>
-                    </div>
-
-                    <div class="metric-ring-card tilt-card">
-                        <div class="svg-ring-wrapper">
-                            <svg class="ring-svg" viewBox="0 0 120 120">
-                                <circle class="ring-bg" cx="60" cy="60" r="50"></circle>
-                                <circle class="ring-fill ring-emerald" cx="60" cy="60" r="50" data-percent="99.2"></circle>
-                            </svg>
-                            <span class="ring-text">99.2%</span>
-                        </div>
-                        <h4>Latency Reduction</h4>
-                        <p>Optimized async WebSockets and vectorized tick data pipelines.</p>
-                    </div>
-
-                    <div class="metric-ring-card tilt-card">
-                        <div class="svg-ring-wrapper">
-                            <svg class="ring-svg" viewBox="0 0 120 120">
-                                <circle class="ring-bg" cx="60" cy="60" r="50"></circle>
-                                <circle class="ring-fill ring-cyan" cx="60" cy="60" r="50" data-percent="96.5"></circle>
-                            </svg>
-                            <span class="ring-text">96.5%</span>
-                        </div>
-                        <h4>Token Efficiency</h4>
-                        <p>Structured prompt decomposition & context window minimization.</p>
-                    </div>
-                </div>
-
-                <!-- Bento Capabilities Grid -->
-                <div class="bento-capabilities-grid">
-                    <!-- Box 1: Multi-Agent Systems (Wide) -->
-                    <div class="bento-card bento-wide tilt-card">
-                        <div class="bento-card-header">
-                            <div class="bento-icon-wrapper"><i class="fas fa-robot"></i></div>
-                            <span class="bento-tag">CORE FOCUS</span>
-                        </div>
-                        <h3>Agentic AI & Multi-Agent Orchestration</h3>
-                        <p>Architecting autonomous prompt pipelines using Gemini 2.5 and Claude 3.5. Expert in task decomposition, state machine persistence, deterministic compliance validation, and async WebSockets event streaming.</p>
-                        <div class="bento-tech-pills">
-                            <span class="tech-pill">FastAPI</span>
-                            <span class="tech-pill">Gemini 2.5</span>
-                            <span class="tech-pill">Claude 3.5</span>
-                            <span class="tech-pill">FAISS Vector Store</span>
-                            <span class="tech-pill">WebSockets</span>
-                            <span class="tech-pill">LangChain</span>
-                        </div>
-                    </div>
-
-                    <!-- Box 2: Quant & FinTech -->
-                    <div class="bento-card bento-compact tilt-card">
-                        <div class="bento-card-header">
-                            <div class="bento-icon-wrapper"><i class="fas fa-chart-line"></i></div>
-                            <span class="bento-tag">QUANT ENGINE</span>
-                        </div>
-                        <h3>Quant Trading & Financial Risk RAG</h3>
-                        <p>Vectorized strategy engines with 28 technical indicators, historical OHLCV tick data backtesters, and Value at Risk (VaR) Monte Carlo simulation routines.</p>
-                        <div class="bento-tech-pills">
-                            <span class="tech-pill">XGBoost</span>
-                            <span class="tech-pill">FinBERT</span>
-                            <span class="tech-pill">Monte Carlo</span>
-                            <span class="tech-pill">Pandas/NumPy</span>
-                        </div>
-                    </div>
-
-                    <!-- Box 3: Computer Vision -->
-                    <div class="bento-card bento-medium tilt-card">
-                        <div class="bento-card-header">
-                            <div class="bento-icon-wrapper"><i class="fas fa-eye"></i></div>
-                            <span class="bento-tag">VISION & AFFECTIVE</span>
-                        </div>
-                        <h3>Real-Time Vision & Affective AI</h3>
-                        <p>Sub-30ms inference processing 60 FPS streams using MediaPipe 468 3D facial landmarks and PyTorch micro-expression classifiers.</p>
-                        <div class="bento-tech-pills">
-                            <span class="tech-pill">MediaPipe</span>
-                            <span class="tech-pill">PyTorch</span>
-                            <span class="tech-pill">OpenCV</span>
-                        </div>
-                    </div>
-
-                    <!-- Box 4: Distributed Security & Full Stack -->
-                    <div class="bento-card bento-large tilt-card">
-                        <div class="bento-card-header">
-                            <div class="bento-icon-wrapper"><i class="fas fa-shield-halved"></i></div>
-                            <span class="bento-tag">SYSTEMS & SECURITY</span>
-                        </div>
-                        <h3>Distributed Systems & Firmware Security</h3>
-                        <p>Static binary disassembly engines auditing embedded banking firmware binaries for cipher flaws, alongside responsive React/Vite full-stack web applications.</p>
-                        <div class="bento-tech-pills">
-                            <span class="tech-pill">React</span>
-                            <span class="tech-pill">Vite</span>
-                            <span class="tech-pill">Assembly</span>
-                            <span class="tech-pill">Docker</span>
-                            <span class="tech-pill">Python C-Audit</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="cv-banner-card tilt-card">
-                    <div class="cv-banner-info">
-                        <h4>Need Atharv's Full Curriculum Vitae & Technical Credentials?</h4>
-                        <p>Download the complete PDF resume containing full project references, architecture diagrams, and metrics.</p>
-                    </div>
-                    <a href="Atharv_res.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download Full Resume</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 02: Interactive AI Agent Prompt Playground -->
-        <section id="playground" class="reveal">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">02 / LIVE INTERACTIVE PLAYGROUND</span>
-                    <h2>Interactive AI Agent Playground</h2>
-                    <p class="section-desc">Pick an agent system template below, customize the input payload, and execute live simulated multi-agent reasoning.</p>
-                </div>
-
-                <div class="playground-wrapper">
-                    <div class="playground-sidebar">
-                        <div class="sidebar-title"><i class="fas fa-sliders"></i> Prompt Scenarios</div>
-                        <button class="prompt-preset-btn active" data-preset="sankalp">
-                            <i class="fas fa-robot"></i>
-                            <div>
-                                <strong>Sankalp Credit Scout</strong>
-                                <span>5-Agent Microloan Audit</span>
-                            </div>
-                        </button>
-                        <button class="prompt-preset-btn" data-preset="copilot">
-                            <i class="fas fa-chart-pie"></i>
-                            <div>
-                                <strong>Financial RAG Copilot</strong>
-                                <span>4-Agent Market & Risk Engine</span>
-                            </div>
-                        </button>
-                        <button class="prompt-preset-btn" data-preset="sentimo">
-                            <i class="fas fa-eye"></i>
-                            <div>
-                                <strong>Sentimo Face Mesh</strong>
-                                <span>Micro-Expression Inference</span>
-                            </div>
-                        </button>
-                        <button class="prompt-preset-btn" data-preset="firmcrypt">
-                            <i class="fas fa-shield-virus"></i>
-                            <div>
-                                <strong>FirmCrypt Auditor</strong>
-                                <span>Banking Firmware Cipher Audit</span>
-                            </div>
-                        </button>
-                    </div>
-
-                    <div class="playground-main">
-                        <div class="prompt-input-box">
-                            <div class="box-header">
-                                <span><i class="fas fa-terminal"></i> SIMULATED AGENT INPUT PAYLOAD</span>
-                                <button id="runPlaygroundBtn" class="btn btn-sm btn-primary"><i class="fas fa-play"></i> Run Agent Workflow</button>
-                            </div>
-                            <textarea id="playgroundInput" readonly></textarea>
-                        </div>
-
-                        <div class="prompt-output-box">
-                            <div class="box-header">
-                                <span><i class="fas fa-code"></i> REAL-TIME EXECUTION LOG & JSON OUTPUT</span>
-                                <span class="badge-status" id="playgroundStatus">IDLE</span>
-                            </div>
-                            <div class="output-console-body" id="playgroundOutput">
-                                <div class="log-line text-muted">Select a scenario on the left and click "Run Agent Workflow" to inspect multi-agent orchestration.</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 03: Production Systems Catalog -->
-        <section id="projects" class="reveal">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">03 / FEATURED SYSTEMS</span>
-                    <h2>Production Engineering Catalog</h2>
-                    <p class="section-desc">Explore 11 production-grade systems spanning agentic workflows, quantitative FinTech, vision, and full-stack ML.</p>
-                </div>
-
-                <div class="portfolio-filters">
-                    <button class="filter-btn active" data-filter="all">All Systems (11)</button>
-                    <button class="filter-btn" data-filter="agentic">Agentic AI & LLMs</button>
-                    <button class="filter-btn" data-filter="quant">Quant & FinTech</button>
-                    <button class="filter-btn" data-filter="vision_security">Vision & Security</button>
-                    <button class="filter-btn" data-filter="fullstack_ml">Full-Stack & ML</button>
-                </div>
-
-                <div class="project-bento-grid" id="projectsContainer">
-                    <!-- Dynamic 3D tilt project cards rendered by script.js -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 04: Systems Architecture FAQ Accordion -->
-        <section id="faq" class="reveal">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">04 / ARCHITECTURAL Q&A</span>
-                    <h2>Systems Architecture Decisions</h2>
-                    <p class="section-desc">Technical breakdown of design choices, guardrails, and scalability strategies.</p>
-                </div>
-
-                <div class="faq-accordion-list">
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>How do you handle LLM fallback strategies in multi-agent pipelines like Sankalp?</span>
-                            <i class="fas fa-chevron-down"></i>
-                        </button>
-                        <div class="faq-answer">
-                            <p>We implement a dual-engine prompt pipeline (Gemini 2.5 Pro as primary, Claude 3.5 Sonnet as secondary). If response latency exceeds 1.8 seconds or JSON parsing fails validation against our Pydantic schemas, an automated fallback router dispatches to the secondary engine while recording telemetry events in SQLite.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>What vector database indexing strategy is used for the Financial RAG Engine?</span>
-                            <i class="fas fa-chevron-down"></i>
-                        </button>
-                        <div class="faq-answer">
-                            <p>We utilize FAISS (Facebook AI Similarity Search) with IndexFlatIP / HNSW for sub-10ms inner product vector lookups. Financial disclosures are chunked using sentence-boundary aware tokenizers with 15% overlap to preserve numeric context across financial balance sheets.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>How is sub-30ms real-time processing achieved in Sentimo facial vision tracking?</span>
-                            <i class="fas fa-chevron-down"></i>
-                        </button>
-                        <div class="faq-answer">
-                            <p>By leveraging MediaPipe's lightweight C++ underlying framework to extract 468 3D landmark coordinates on CPU without sending raw video frames over the wire. Only normalized geometric distance tensors are passed into our PyTorch micro-expression classifier.</p>
-                        </div>
-                    </div>
-
-                    <div class="faq-item">
-                        <button class="faq-question">
-                            <span>How do your quantitative backtesters handle slippage and market impact?</span>
-                            <i class="fas fa-chevron-down"></i>
-                        </button>
-                        <div class="faq-answer">
-                            <p>Project Odyssey incorporates dynamic ATR-based position sizing and models bid-ask spread slippage (default 0.02% per trade) + exchange taker fees. Order routing execution is simulated against historical tick-by-tick OHLCV data to prevent lookahead bias.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Slide-over Architectural Modal Drawer -->
-        <div class="modal-overlay" id="projectModal">
-            <div class="modal-drawer">
-                <button class="modal-close-btn" id="modalClose" aria-label="Close modal">
-                    <i class="fas fa-times"></i>
-                </button>
-                <div class="modal-header">
-                    <span class="project-category-badge" id="modalCategory">Agentic AI</span>
-                    <h3 id="modalTitle">Project Title</h3>
-                    <p class="modal-subtitle" id="modalSubtitle">Subheader</p>
-                </div>
-
-                <div class="modal-section-title">SYSTEM ARCHITECTURE & PROCESS FLOW</div>
-                <div class="architecture-box" id="modalArchitecture">
-                    <!-- Architecture flow diagram -->
-                </div>
-
-                <div class="modal-section-title">KEY SYSTEM CAPABILITIES</div>
-                <ul class="modal-features-list" id="modalFeatures">
-                    <!-- Features list -->
-                </ul>
-
-                <div class="modal-section-title">TECHNOLOGY STACK</div>
-                <div class="project-tags" id="modalTags">
-                    <!-- Tech tags -->
-                </div>
-            </div>
-        </div>
-
-        <!-- Section 05: Contact & Direct Collaboration -->
-        <section id="contact" class="reveal">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">05 / DIRECT COMMUNICATIONS</span>
-                    <h2>Initiate Collaboration</h2>
-                    <p class="section-desc">Open for Lead AI Architecture, Quant Engineering, and Contract Engineering roles.</p>
-                </div>
-
-                <div class="contact-grid-modern">
-                    <div class="contact-card-main tilt-card">
-                        <h3>Let's Build Intelligent Systems Together</h3>
-                        <p>Have an ambitious AI project, quantitative strategy pipeline, or multi-agent architecture to build? Get in touch directly.</p>
-
-                        <div class="contact-methods">
-                            <div class="contact-method-item">
-                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-                                <div class="contact-detail">
-                                    <span class="detail-label">DIRECT EMAIL</span>
-                                    <div class="email-copy-row">
-                                        <span class="detail-value" id="emailText">atharv.engineer@domain.com</span>
-                                        <button class="btn-copy-email" id="copyEmailBtn" title="Copy email address">
-                                            <i class="fas fa-copy"></i> Copy
-                                        </button>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="contact-method-item">
-                                <div class="contact-icon"><i class="fas fa-globe"></i></div>
-                                <div class="contact-detail">
-                                    <span class="detail-label">LOCATION & WORK MODE</span>
-                                    <span class="detail-value">India / Available for Remote Global Engineering</span>
-                                </div>
-                            </div>
-
-                            <div class="contact-method-item">
-                                <div class="contact-icon"><i class="fas fa-check-circle"></i></div>
-                                <div class="contact-detail">
-                                    <span class="detail-label">AVAILABILITY</span>
-                                    <span class="detail-value">Open for Lead AI Architect & Senior Quant Roles</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="social-pills-row">
-                            <a href="https://github.com" target="_blank" class="social-pill"><i class="fab fa-github"></i> GitHub</a>
-                            <a href="https://linkedin.com" target="_blank" class="social-pill"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                            <a href="Atharv_res.pdf" download class="social-pill"><i class="fas fa-file-pdf"></i> Download CV</a>
-                        </div>
-                    </div>
-
-                    <form class="contact-form-modern tilt-card" action="https://api.web3forms.com/submit" method="POST">
-                        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
-
-                        <div class="input-group">
-                            <input type="text" name="name" id="name" required placeholder=" ">
-                            <label for="name">Your Name / Organization</label>
-                        </div>
-                        <div class="input-group">
-                            <input type="email" name="email" id="email" required placeholder=" ">
-                            <label for="email">Email Address</label>
-                        </div>
-                        <div class="input-group">
-                            <textarea name="message" id="message" required placeholder=" "></textarea>
-                            <label for="message">Project Outline or Inquiries</label>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-paper-plane"></i> Send Inquiry Message</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Toast Notification for Copy Email -->
-    <div class="toast-notification" id="toast">Email address copied to clipboard!</div>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-brand">
-                <a href="#hero" class="logo"><i class="fas fa-brain"></i> ATHARV<span>.AI</span></a>
-                <p>Architecting Intelligent Systems & Distributed AI Workflows.</p>
-            </div>
-            <p class="copyright">&copy; 2026 Atharv Shewale. Built with Precision & Care.</p>
-            <div class="social-links">
-                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            </div>
-        </div>
+      <div class="wrap ft-bot">
+        <span>&copy; 2026 Atharv Shewale &middot; +91-7558433968</span>
+        <span class="ft-col"><i class="ft-heart" aria-hidden="true"><svg viewBox="0 0 16 14"><path d="M8 13.2S1 9 1 4.6A3.6 3.6 0 0 1 8 3a3.6 3.6 0 0 1 7 1.6C15 9 8 13.2 8 13.2z"/></svg></i>Engineered &amp; coded with love in India</span>
+      </div>
     </footer>
+  </section>
+</main>
 
-    <script src="script.js"></script>
+<!-- CASE STUDY DRAWER -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Case study">
+  <div class="bar">
+    <span class="kick sm" id="csCrumb" style="--kr:0deg">case study</span>
+    <button class="x" id="csClose" aria-label="Close">✕</button>
+  </div>
+  <div class="cs" id="cs"></div>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.min.js"></script>
+<script src="head-data.js"></script>
+<script src="knoll-hulls.js"></script>
+<script src="script.js"></script>
 </body>
-
 </html>
